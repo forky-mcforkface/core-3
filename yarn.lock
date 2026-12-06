@@ -5872,15 +5872,15 @@ __metadata:
   linkType: hard
 
 "cross-spawn@npm:^6.0.0":
-  version: 6.0.6
-  resolution: "cross-spawn@npm:6.0.6"
+  version: 6.0.8
+  resolution: "cross-spawn@npm:6.0.8"
   dependencies:
     nice-try: "npm:^1.0.4"
     path-key: "npm:^2.0.1"
     semver: "npm:^5.5.0"
     shebang-command: "npm:^1.2.0"
     which: "npm:^1.2.9"
-  checksum: 10c0/bf61fb890e8635102ea9bce050515cf915ff6a50ccaa0b37a17dc82fded0fb3ed7af5478b9367b86baee19127ad86af4be51d209f64fd6638c0862dca185fe1d
+  checksum: 10c0/92a9fa95762ca2aeb6edd66be3497a08f5a6a128a1f6f31bef4fb8b9334b51daef6c3a398cc42db9ee2601a18a1e2719cda4ff24ddbf6dba9d446bbadc6097b3
   languageName: node
   linkType: hard
 
