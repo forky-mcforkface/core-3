@@ -4352,6 +4352,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@vaadin/component-base@npm:~25.3.9":
+  version: 25.3.9
+  resolution: "@vaadin/component-base@npm:25.3.9"
+  dependencies:
+    "@open-wc/dedupe-mixin": "npm:^1.3.0"
+    "@vaadin/vaadin-development-mode-detector": "npm:^2.0.0"
+    "@vaadin/vaadin-usage-statistics": "npm:^2.1.0"
+    lit: "npm:^3.0.0"
+  checksum: 10c0/da53d6d1764f53681ec8216c1ef149223de1946829356d12c51f3fccdc959274ba8ff7222a98faf119a2c65b348bb6a3bcadaf6bf775979ace27235049225f75
+  languageName: node
+  linkType: hard
+
 "@vaadin/confirm-dialog@npm:~25.3.4":
   version: 25.3.4
   resolution: "@vaadin/confirm-dialog@npm:25.3.4"
@@ -4445,14 +4457,14 @@ __metadata:
   linkType: hard
 
 "@vaadin/icon@npm:~25.3.4":
-  version: 25.3.4
-  resolution: "@vaadin/icon@npm:25.3.4"
+  version: 25.3.9
+  resolution: "@vaadin/icon@npm:25.3.9"
   dependencies:
     "@open-wc/dedupe-mixin": "npm:^1.3.0"
-    "@vaadin/component-base": "npm:~25.3.4"
-    "@vaadin/vaadin-themable-mixin": "npm:~25.3.4"
+    "@vaadin/component-base": "npm:~25.3.9"
+    "@vaadin/vaadin-themable-mixin": "npm:~25.3.9"
     lit: "npm:^3.0.0"
-  checksum: 10c0/31ceba6969d79275ce8c492c64ab588e708937f5fef4f5182e007af7465fe32aa936d05fe58ffb1c28009fe7becc434cc5b86a6b4a26dffc34863a64f6414186
+  checksum: 10c0/8cc87f7f7b3a4735d18bd24f2ff8837aade1acc2f9174ff754f148317c64270a875a6ecd34ff4fa406c36e8df516e52dee4faac8e6ca8b095aaab9aa7bda9d05
   languageName: node
   linkType: hard
 
@@ -4721,6 +4733,17 @@ __metadata:
     "@vaadin/component-base": "npm:~25.3.4"
     lit: "npm:^3.0.0"
   checksum: 10c0/fb221d949a3f36bbfbf2d72ef659ec70074c30c91d3abb6bcd319c1de9378275c2cc5df5aadfb1b6d7c817de3c89ac0bcdad4aeeca8547f574c1b5f1bf7d0f6c
+  languageName: node
+  linkType: hard
+
+"@vaadin/vaadin-themable-mixin@npm:~25.3.9":
+  version: 25.3.9
+  resolution: "@vaadin/vaadin-themable-mixin@npm:25.3.9"
+  dependencies:
+    "@open-wc/dedupe-mixin": "npm:^1.3.0"
+    "@vaadin/component-base": "npm:~25.3.9"
+    lit: "npm:^3.0.0"
+  checksum: 10c0/8b0137b03cafe01a7f4c44c14095d9432e801ce8b1b1c6bb2656f5187f9c4af04954ac568435da3ba452d164570286476f616983eb0fe2e3d7c86213b6bf3361
   languageName: node
   linkType: hard
 
